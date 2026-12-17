@@ -1,5 +1,7 @@
 **English** | [简体中文](README.zh-CN.md)
 
+> **AI processing note:** This repository and its documentation were prepared and are maintained with **DeepSeek V4.1 Flash 1214** on behalf of the device owner.
+
 # proprietary_vendor_xiaomi_muyu
 
 LineageOS-style vendor repository for the Xiaomi Pad 7 Pro (`muyu`). **No proprietary blobs or firmware are committed here.**

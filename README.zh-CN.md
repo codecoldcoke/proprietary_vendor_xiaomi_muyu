@@ -1,5 +1,7 @@
 **简体中文** | [English](README.md)
 
+> **AI 处理说明：** 本仓库及文档由 **DeepSeek V4.1 Flash 1214** 整理与处理。
+
 # proprietary_vendor_xiaomi_muyu
 
 小米平板 7 Pro（muyu）的 LineageOS 风格 vendor 仓库。**这里不包含任何专有 blobs 或固件。**
